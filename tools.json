@@ -2119,6 +2119,19 @@
     "pick_when": "You want to design agent graphs visually and run them in code."
   },
   {
+    "name": "SafeCLI",
+    "url": "https://safecli.org/docs/agents",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that checks public DNS and website entry and reports when each website check ran.",
+    "pick_when": "You need to tell whether the observation in a release report predates your deployment."
+  },
+  {
     "name": "ScrapingRabbit MCP",
     "url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
     "category": "mcp",
