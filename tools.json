@@ -1131,6 +1131,19 @@
     "pick_when": "You want agents that keep and manage memory across sessions."
   },
   {
+    "name": "Liebreich EU Compliance MCP",
+    "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MCP server and zero-dependency CLI for EU compliance checks: XRechnung 3.0.2, ZUGFeRD 2.3, GDPR, BFSG, NIS2, DORA, and VIES/LEI.",
+    "pick_when": "You need agents to validate German e-invoices or EU regulatory obligations via MCP or CLI."
+  },
+  {
     "name": "lighteval",
     "url": "https://github.com/huggingface/lighteval",
     "category": "evals-and-red-teaming",
