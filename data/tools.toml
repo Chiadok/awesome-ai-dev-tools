@@ -1651,6 +1651,17 @@ self_hostable = false
 maintainer = false
 
 [[tool]]
+name = "Groundsocial"
+url = "https://groundsocial.dev"
+category = "rag-and-data"
+blurb = "Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON."
+pick_when = "You want an agent to read public social data over MCP or REST with one key and pay-per-call credits."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "YouTube Transcript Scraper (Apify)"
 url = "https://apify.com/johnvc/YoutubeTranscripts"
 category = "rag-and-data"
