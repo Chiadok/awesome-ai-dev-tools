@@ -1586,6 +1586,19 @@
     "pick_when": "You tune models on a Mac."
   },
   {
+    "name": "MOTSELL VPS Catalog MCP",
+    "url": "https://github.com/motsell/vps-catalog-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Read-only Go MCP server for filtering MOTSELL KVM VPS plans by CPU, RAM, disk, location, and 1 to 12 month rental pricing.",
+    "pick_when": "You want an MCP client to look up verified VPS specs, USD rental prices, and checkout links from a local Go binary."
+  },
+  {
     "name": "Movoa",
     "url": "https://movoa.ai/",
     "category": "mcp",
