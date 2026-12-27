@@ -2243,3 +2243,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "SafeCLI"
+url = "https://safecli.org/docs/agents"
+category = "mcp"
+blurb = "Hosted MCP server that checks public DNS and website entry and reports when each website check ran."
+pick_when = "You need to tell whether the observation in a release report predates your deployment."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
