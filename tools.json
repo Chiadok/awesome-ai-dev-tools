@@ -1027,6 +1027,19 @@
     "pick_when": "You want a terminal agent that works with any OpenAI-compatible model provider."
   },
   {
+    "name": "Kaeso",
+    "url": "https://github.com/logicplanes/kaeso",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Self-hosted MIT Rust AI gateway. Apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key.",
+    "pick_when": "You want a self-hosted gateway with hard or soft budgets, roles, and audit logs."
+  },
+  {
     "name": "Kilo Code",
     "url": "https://github.com/Kilo-Org/kilocode",
     "category": "coding-agents",
