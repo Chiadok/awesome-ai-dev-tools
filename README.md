@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**204 tools.** Links last checked on 2026-12-14.
+**206 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -122,6 +122,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
 - [Portkey Admin MCP](https://github.com/CodesWhat/portkey-admin-mcp) - MCP server for managing Portkey prompts, configs, keys, analytics and governance. Pick it when you run Portkey and want an agent to administer it. open source, self-hostable, free, maintainer.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
+- [SafeCLI](https://safecli.org/docs/agents) - Hosted MCP server that checks public DNS and website entry and reports when each website check ran. Pick it when you need to tell whether the observation in a release report predates your deployment. closed source, freemium, maintainer.
 - [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
 - [Superaligned](https://github.com/superaligned-to/superaligned) - Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine. Pick it when you want what you tell one coding agent to be known by the others, and old facts replaced when they change. open source, self-hostable, freemium, maintainer.
 - [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.
@@ -177,6 +178,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - Web data API, CLI, and MCP for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor, turning sites into Markdown or JSON. Pick it when you want live web data and browser automation through one API. AGPL-3.0, self-hostable, freemium.
 - [Forgetless](https://github.com/pzzaworks/forgetless) - Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget. Pick it when you need to fit large documents into a fixed context budget without calling a hosted API. open source, self-hostable, free, maintainer.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com) - YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings. Pick it when you need YouTube video transcripts and video search in an agent or RAG pipeline through one API key. closed source, freemium, maintainer.
+- [Groundsocial](https://groundsocial.dev) - Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON. Pick it when you want an agent to read public social data over MCP or REST with one key and pay-per-call credits. closed source, freemium, maintainer.
 - [LanceDB](https://github.com/lancedb/lancedb) - Embedded vector database built on the Lance data format. Pick it when you want an embedded store that works on local files. Apache-2.0, self-hostable, free.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Graph-based retrieval-augmented generation that is simple and fast. Pick it when you want retrieval that uses a knowledge graph. MIT, self-hostable, free.
 - [Marker](https://github.com/datalab-to/marker) - Converts PDFs and images to Markdown or JSON with good layout handling. Pick it when you want high-quality PDF to Markdown conversion. Apache-2.0, self-hostable, free.

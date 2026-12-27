@@ -845,6 +845,19 @@
     "pick_when": "You want local chat without a GPU."
   },
   {
+    "name": "Groundsocial",
+    "url": "https://groundsocial.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON.",
+    "pick_when": "You want an agent to read public social data over MCP or REST with one key and pay-per-call credits."
+  },
+  {
     "name": "Guardrails AI",
     "url": "https://github.com/guardrails-ai/guardrails",
     "category": "guardrails-and-privacy",
@@ -2130,6 +2143,19 @@
     "health": "ok",
     "blurb": "Visual programming environment for building AI agent graphs.",
     "pick_when": "You want to design agent graphs visually and run them in code."
+  },
+  {
+    "name": "SafeCLI",
+    "url": "https://safecli.org/docs/agents",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that checks public DNS and website entry and reports when each website check ran.",
+    "pick_when": "You need to tell whether the observation in a release report predates your deployment."
   },
   {
     "name": "ScrapingRabbit MCP",
