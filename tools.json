@@ -832,6 +832,19 @@
     "pick_when": "You want local chat without a GPU."
   },
   {
+    "name": "Groundsocial",
+    "url": "https://groundsocial.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON.",
+    "pick_when": "You want an agent to read public social data over MCP or REST with one key and pay-per-call credits."
+  },
+  {
     "name": "Guardrails AI",
     "url": "https://github.com/guardrails-ai/guardrails",
     "category": "guardrails-and-privacy",
