@@ -2275,6 +2275,19 @@
     "pick_when": "You want live public social media data for an agent or app, with no scrapers to run."
   },
   {
+    "name": "SpideyData MCP Server",
+    "url": "https://kieapi.com/mcp-server",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server that gives agents live web, SERP, SEO, social and Google Maps data over Streamable HTTP.",
+    "pick_when": "You want an agent to fetch live search results, SEO metrics, Reddit, YouTube or maps data through one API key."
+  },
+  {
     "name": "Stagehand",
     "url": "https://github.com/browserbase/stagehand",
     "category": "browser-agents",
