@@ -2278,6 +2278,28 @@ self_hostable = true
 maintainer = true
 
 [[tool]]
+name = "MOTSELL VPS Catalog MCP"
+url = "https://github.com/motsell/vps-catalog-mcp"
+category = "mcp"
+blurb = "Read-only Go MCP server for filtering MOTSELL KVM VPS plans by CPU, RAM, disk and 1 to 12 month rental pricing."
+pick_when = "You want an MCP client to look up verified VPS specs, USD rental prices, and checkout links from a local Go binary."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Liebreich EU Compliance MCP"
+url = "https://github.com/Liebreich-Software/liebreich-mcp-compliance"
+category = "mcp"
+blurb = "Hosted MCP server with an MIT CLI for EU compliance checks: XRechnung, ZUGFeRD, GDPR, BFSG, NIS2, DORA and VIES/LEI."
+pick_when = "You need agents to validate German e-invoices or EU regulatory obligations via MCP or CLI."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Kaeso"
 url = "https://github.com/logicplanes/kaeso"
 category = "llm-gateways"
