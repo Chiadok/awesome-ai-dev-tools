@@ -689,6 +689,19 @@
     "pick_when": "You want the shortest path to a Python MCP server."
   },
   {
+    "name": "FinHot",
+    "url": "https://finhot.wangdada8208.xyz/en/agent",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted read-only MCP server and OpenAPI 3.1 API for bilingual (EN/ZH) financial news, event timelines, and periodic briefings.",
+    "pick_when": "You want agents to pull current bilingual financial news and briefings anonymously with zero API keys."
+  },
+  {
     "name": "Firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "category": "rag-and-data",
