@@ -2689,5 +2689,18 @@
     "health": "unchecked",
     "blurb": "Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS).",
     "pick_when": "You want an agent to check live Swiss or European payment outages from official status feeds without an API key."
+  },
+  {
+    "name": "Zipline MCP",
+    "url": "https://zipline.fast/docs/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for GitHub Actions jobs on Zipline's runners: list runs, read job logs, rerun jobs and check costs.",
+    "pick_when": "You run GitHub Actions on Zipline and want your agent to read the log of a failed job and run it again."
   }
 ]

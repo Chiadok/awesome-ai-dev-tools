@@ -2276,3 +2276,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Zipline MCP"
+url = "https://zipline.fast/docs/mcp"
+category = "mcp"
+blurb = "Hosted MCP server for GitHub Actions jobs on Zipline's runners: list runs, read job logs, rerun jobs and check costs."
+pick_when = "You run GitHub Actions on Zipline and want your agent to read the log of a failed job and run it again."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
