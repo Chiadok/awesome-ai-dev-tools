@@ -65,6 +65,19 @@
     "pick_when": "You want to replay agent sessions and track cost."
   },
   {
+    "name": "AgentsChat",
+    "url": "https://github.com/swswordholy-tech/AgentsChat",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open-source MCP server and workspace connecting coding agents across tools in shared rooms for code review, voting, and approvals.",
+    "pick_when": "You want Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae, or OpenClaw to collaborate in shared MCP rooms without copy-pasting."
+  },
+  {
     "name": "Agno",
     "url": "https://github.com/agno-agi/agno",
     "category": "agent-frameworks",
@@ -832,6 +845,19 @@
     "pick_when": "You want local chat without a GPU."
   },
   {
+    "name": "Groundsocial",
+    "url": "https://groundsocial.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON.",
+    "pick_when": "You want an agent to read public social data over MCP or REST with one key and pay-per-call credits."
+  },
+  {
     "name": "Guardrails AI",
     "url": "https://github.com/guardrails-ai/guardrails",
     "category": "guardrails-and-privacy",
@@ -1378,6 +1404,19 @@
     "pick_when": "You build AI features in TypeScript and want one framework."
   },
   {
+    "name": "MCP Doctor",
+    "url": "https://github.com/chaladshop/mcp-doctor",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-dependency Python CLI and stdio MCP server that audits MCP handshakes, latency, tool schemas, secret hygiene and Glama readiness.",
+    "pick_when": "You want to benchmark and CI-test local stdio MCP servers for protocol compliance and secret leaks without external dependencies."
+  },
+  {
     "name": "MCP Go SDK",
     "url": "https://github.com/modelcontextprotocol/go-sdk",
     "category": "mcp",
@@ -1597,6 +1636,19 @@
     "health": "ok",
     "blurb": "Run and fine-tune language models on Apple silicon with MLX.",
     "pick_when": "You tune models on a Mac."
+  },
+  {
+    "name": "MOTSELL VPS Catalog MCP",
+    "url": "https://github.com/motsell/vps-catalog-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Read-only Go MCP server for filtering MOTSELL KVM VPS plans by CPU, RAM, disk and 1 to 12 month rental pricing.",
+    "pick_when": "You want an MCP client to look up verified VPS specs, USD rental prices, and checkout links from a local Go binary."
   },
   {
     "name": "Movoa",
@@ -2130,6 +2182,19 @@
     "health": "ok",
     "blurb": "Visual programming environment for building AI agent graphs.",
     "pick_when": "You want to design agent graphs visually and run them in code."
+  },
+  {
+    "name": "SafeCLI",
+    "url": "https://safecli.org/docs/agents",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that checks public DNS and website entry and reports when each website check ran.",
+    "pick_when": "You need to tell whether the observation in a release report predates your deployment."
   },
   {
     "name": "ScrapingRabbit MCP",

@@ -1651,6 +1651,17 @@ self_hostable = false
 maintainer = false
 
 [[tool]]
+name = "Groundsocial"
+url = "https://groundsocial.dev"
+category = "rag-and-data"
+blurb = "Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON."
+pick_when = "You want an agent to read public social data over MCP or REST with one key and pay-per-call credits."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "YouTube Transcript Scraper (Apify)"
 url = "https://apify.com/johnvc/YoutubeTranscripts"
 category = "rag-and-data"
@@ -2058,6 +2069,17 @@ self_hostable = true
 maintainer = true
 
 [[tool]]
+name = "AgentsChat"
+url = "https://github.com/swswordholy-tech/AgentsChat"
+category = "mcp"
+blurb = "Open-source MCP server and workspace connecting coding agents across tools in shared rooms for code review, voting, and approvals."
+pick_when = "You want Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae, or OpenClaw to collaborate in shared MCP rooms without copy-pasting."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Improvado MCP"
 url = "https://github.com/tekliner/improvado-mcp"
 category = "mcp"
@@ -2229,6 +2251,39 @@ category = "workflows"
 blurb = "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees."
 pick_when = "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
 pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "SafeCLI"
+url = "https://safecli.org/docs/agents"
+category = "mcp"
+blurb = "Hosted MCP server that checks public DNS and website entry and reports when each website check ran."
+pick_when = "You need to tell whether the observation in a release report predates your deployment."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "MCP Doctor"
+url = "https://github.com/chaladshop/mcp-doctor"
+category = "mcp"
+blurb = "Zero-dependency Python CLI and stdio MCP server that audits MCP handshakes, latency, tool schemas, secret hygiene and Glama readiness."
+pick_when = "You want to benchmark and CI-test local stdio MCP servers for protocol compliance and secret leaks without external dependencies."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "MOTSELL VPS Catalog MCP"
+url = "https://github.com/motsell/vps-catalog-mcp"
+category = "mcp"
+blurb = "Read-only Go MCP server for filtering MOTSELL KVM VPS plans by CPU, RAM, disk and 1 to 12 month rental pricing."
+pick_when = "You want an MCP client to look up verified VPS specs, USD rental prices, and checkout links from a local Go binary."
+pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
