@@ -2184,6 +2184,19 @@
     "pick_when": "You need to check extracted values against the page, or want to self-host behind Reducto client code."
   },
   {
+    "name": "RebillGraph",
+    "url": "https://github.com/chinnac52/Rebill-Graph",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local Python profiler that maps context rebilling, repeated tool output and token usage in coding-agent transcripts.",
+    "pick_when": "You want to prove which repeated content your coding agent keeps paying to reread, without uploading the transcript."
+  },
+  {
     "name": "RedactMint",
     "url": "https://redactmint.pages.dev/",
     "category": "guardrails-and-privacy",

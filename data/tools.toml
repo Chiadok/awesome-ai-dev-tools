@@ -2331,3 +2331,14 @@ pricing = "free"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "RebillGraph"
+url = "https://github.com/chinnac52/Rebill-Graph"
+category = "observability"
+blurb = "Local Python profiler that maps context rebilling, repeated tool output and token usage in coding-agent transcripts."
+pick_when = "You want to prove which repeated content your coding agent keeps paying to reread, without uploading the transcript."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
