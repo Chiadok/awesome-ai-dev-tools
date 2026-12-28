@@ -2279,7 +2279,7 @@
     "url": "https://kieapi.com/mcp-server",
     "category": "mcp",
     "license": null,
-    "open_source": true,
+    "open_source": false,
     "self_hostable": false,
     "pricing": "freemium",
     "maintainer": true,
