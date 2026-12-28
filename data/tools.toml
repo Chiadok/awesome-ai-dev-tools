@@ -2320,3 +2320,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "AI K-Stock Data"
+url = "https://aikstockdata.com/en/api"
+category = "rag-and-data"
+blurb = "Static JSON/CSV feeds and hosted MCP for 2,774 Korean listed stocks: T+1 settled closes, DART filings with timestamps, and earnings."
+pick_when = "You want Korean equity closing prices and DART filings in Python or an agent without an API key or sign-up."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
