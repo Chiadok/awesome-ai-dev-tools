@@ -182,6 +182,19 @@
     "pick_when": "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
   },
   {
+    "name": "Appcanto MCP",
+    "url": "https://github.com/Younkyum/appcanto-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Remote Streamable HTTP MCP server (21 tools, Bearer auth) querying App Store Connect, Google Play, AdMob, AdSense and GA4.",
+    "pick_when": "You ship iOS or Android apps and want Claude Code or Cursor to query unified store sales, ad revenue and GA4 metrics."
+  },
+  {
     "name": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "category": "observability",
