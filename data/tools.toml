@@ -2298,3 +2298,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Kaeso"
+url = "https://github.com/logicplanes/kaeso"
+category = "llm-gateways"
+blurb = "Self-hosted MIT Rust AI gateway. Apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key."
+pick_when = "You want a self-hosted gateway with hard or soft budgets, roles, and audit logs."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
