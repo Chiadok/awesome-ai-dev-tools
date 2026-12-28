@@ -117,6 +117,19 @@
     "pick_when": "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
   },
   {
+    "name": "AI K-Stock Data",
+    "url": "https://aikstockdata.com/en/api",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Static JSON/CSV feeds and hosted MCP for 2,774 Korean listed stocks: T+1 settled closes, DART filings with timestamps, and earnings.",
+    "pick_when": "You want Korean equity closing prices and DART filings in Python or an agent without an API key or sign-up."
+  },
+  {
     "name": "ai-panel",
     "url": "https://github.com/ai-dashboad/ai-panel",
     "category": "llm-gateways",

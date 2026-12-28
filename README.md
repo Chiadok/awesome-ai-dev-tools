@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**207 tools.** Links last checked on 2026-12-14.
+**208 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -172,6 +172,7 @@ Run open models on your own machine or servers.
 
 Vector search, document parsing, crawling and memory for retrieval.
 
+- [AI K-Stock Data](https://aikstockdata.com/en/api) - Static JSON/CSV feeds and hosted MCP for 2,774 Korean listed stocks: T+1 settled closes, DART filings with timestamps, and earnings. Pick it when you want Korean equity closing prices and DART filings in Python or an agent without an API key or sign-up. open source, free, maintainer.
 - [Chroma](https://github.com/chroma-core/chroma) - Open source vector database that is easy to embed in an application. Pick it when you want a simple vector store for a prototype. Apache-2.0, self-hostable, free.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open source web crawler that outputs Markdown for language models. Pick it when you want a self-hosted crawler for retrieval data. Apache-2.0, self-hostable, free.
 - [Docling](https://github.com/docling-project/docling) - Converts PDFs and other documents into structured text for retrieval. Pick it when you need accurate parsing of PDFs with tables and layout. MIT, self-hostable, free.
