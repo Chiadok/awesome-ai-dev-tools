@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**207 tools.** Links last checked on 2026-12-14.
+**208 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -233,6 +233,7 @@ Tracing, logging and monitoring for LLM applications.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native monitoring for LLMs, vector databases and GPUs. Pick it when you want monitoring that includes GPU and vector database metrics. Apache-2.0, self-hostable, free.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for LLM applications. Pick it when you want LLM traces in your existing OpenTelemetry stack. Apache-2.0, self-hostable, free.
 - [Opik](https://github.com/comet-ml/opik) - Open source platform for tracing and evaluating LLM applications. Pick it when you want tracing and evals from the Comet team. Apache-2.0, self-hostable, free.
+- [RebillGraph](https://github.com/chinnac52/Rebill-Graph) - Local Python profiler that maps context rebilling, repeated tool output, near duplicates, token usage and compaction cost in coding-agent transcripts. Pick it when you want to prove which repeated content your coding agent keeps paying to reread, without uploading the transcript. open source, self-hostable, free, maintainer.
 - [traceroot](https://github.com/traceroot-ai/traceroot) - Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets. Pick it when you want tracing, production checks and dataset evals for agents in one self-hostable tool. open source, self-hostable, freemium, maintainer.
 - [Weave](https://github.com/wandb/weave) - Weights and Biases toolkit for tracing and evaluating LLM applications. Pick it when you use Weights and Biases and want LLM traces there. Apache-2.0, freemium.
 
