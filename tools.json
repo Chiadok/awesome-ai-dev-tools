@@ -2128,7 +2128,7 @@
     "pricing": "free",
     "maintainer": true,
     "health": "unchecked",
-    "blurb": "Local Python profiler that maps context rebilling, repeated tool output, near duplicates, token usage and compaction cost in coding-agent transcripts.",
+    "blurb": "Local Python profiler that maps context rebilling, repeated tool output and token usage in coding-agent transcripts.",
     "pick_when": "You want to prove which repeated content your coding agent keeps paying to reread, without uploading the transcript."
   },
   {
