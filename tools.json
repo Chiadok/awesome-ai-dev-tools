@@ -884,6 +884,19 @@
     "pick_when": "You want local chat without a GPU."
   },
   {
+    "name": "Grades.com Reviews MCP",
+    "url": "https://github.com/smart-sites/grades-reviews-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth MCP server for Grades.com: read and search a business's reviews, draft replies to confirm and send review requests.",
+    "pick_when": "You are building an assistant that answers questions about a business's Google and other online reviews."
+  },
+  {
     "name": "Groundsocial",
     "url": "https://groundsocial.dev",
     "category": "rag-and-data",
