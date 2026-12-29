@@ -2386,3 +2386,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Grades.com Reviews MCP"
+url = "https://github.com/smart-sites/grades-reviews-mcp"
+category = "mcp"
+blurb = "Hosted OAuth MCP server for Grades.com: read and search a business's reviews, draft replies to confirm and send review requests."
+pick_when = "You are building an assistant that answers questions about a business's Google and other online reviews."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
