@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "BulkPublish"
+url = "https://www.bulkpublish.com"
+category = "mcp"
+blurb = "Hosted MCP server that schedules and publishes social media posts to 15 networks and reads their analytics."
+pick_when = "You want an AI assistant to draft, schedule and publish social posts and check how they performed."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

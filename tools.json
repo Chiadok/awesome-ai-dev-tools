@@ -338,6 +338,19 @@
     "pick_when": "You want managed browsers and accept a paid service."
   },
   {
+    "name": "BulkPublish",
+    "url": "https://www.bulkpublish.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that schedules and publishes social media posts to 15 networks and reads their analytics.",
+    "pick_when": "You want an AI assistant to draft, schedule and publish social posts and check how they performed."
+  },
+  {
     "name": "Can MCP",
     "url": "https://can.zeeland.studio/mcp",
     "category": "mcp",
