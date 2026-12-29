@@ -2364,3 +2364,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "SpideyData MCP Server"
+url = "https://kieapi.com/mcp-server"
+category = "mcp"
+blurb = "Hosted remote MCP server that gives agents live web, SERP, SEO, social and Google Maps data over Streamable HTTP."
+pick_when = "You want an agent to fetch live search results, SEO metrics, Reddit, YouTube or maps data through one API key."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
