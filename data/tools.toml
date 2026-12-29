@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "HobStack"
+url = "https://github.com/HobStack/hobstack"
+category = "coding-agents"
+blurb = "Local app with a browser task board that runs Claude Code teams: a lead splits the work, specialists build it and reviewers check it."
+pick_when = "You want a lead agent to split work across a Claude Code team and reviewers to check it."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
