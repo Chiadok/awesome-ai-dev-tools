@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "MiniPerf"
+url = "https://github.com/MaxoPerf/miniperf"
+category = "mcp"
+blurb = "CLI and local MCP server that lets coding agents write, run and debug API, browser and load tests in YAML."
+pick_when = "You want an agent to test the app it builds, with approval before each write and run."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true

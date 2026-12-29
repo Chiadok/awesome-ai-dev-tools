@@ -1664,6 +1664,19 @@
     "pick_when": "You expect billions of vectors and need a cluster."
   },
   {
+    "name": "MiniPerf",
+    "url": "https://github.com/MaxoPerf/miniperf",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "CLI and local MCP server that lets coding agents write, run and debug API, browser and load tests in YAML.",
+    "pick_when": "You want an agent to test the app it builds, with approval before each write and run."
+  },
+  {
     "name": "mistral.rs",
     "url": "https://github.com/EricLBuehler/mistral.rs",
     "category": "local-inference",
