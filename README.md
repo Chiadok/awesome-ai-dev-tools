@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**218 tools.** Links last checked on 2026-12-14.
+**220 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -51,6 +51,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that fixes issues in GitHub repositories and is used on SWE-bench. Pick it when you want to study or reproduce an issue-fixing agent. MIT, self-hostable, free.
 - [Vesper](https://github.com/Kernel-Hunter/vesper) - Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits. Pick it when you want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did. open source, self-hostable, free, maintainer.
 - [Zed](https://github.com/zed-industries/zed) - Fast code editor with built-in AI assistant and agent features. Pick it when you want a native, fast editor with AI built in. custom license, free.
+- [ZHITONG Desktop Panel](https://zhitong.xingyuzhitong.com/en/) - Cross-platform desktop workspace (macOS and Windows) for orchestrating parallel Claude Code, Codex, and Gemini threads. Pick it when you run multiple AI coding agent threads side by side across projects on macOS or Windows. closed source, freemium, maintainer.
 
 ## Agent Frameworks and SDKs
 
@@ -94,6 +95,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [BlenderAPI](https://blenderapi.com/mcp) - Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap. Pick it when you want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit. closed source, paid, maintainer.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK. Pick it when you want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas. closed source, free, maintainer.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
+- [Content Distributor by ZHITONG](https://github.com/HUHANWEN09/zhitong-agent-plugins) - Hosted Streamable HTTP MCP server and single-file CLI for publishing videos and posts across up to 14 social platforms via official APIs. Pick it when you want AI coding agents to draft, dryRun, and schedule multi-platform social publishing with human approval. closed source, freemium, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
 - [CorpusIQ](https://corpusiq.io) - Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial. Pick it when you want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number. closed source, paid, maintainer.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server. Pick it when you want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches. open source, self-hostable, free, maintainer.

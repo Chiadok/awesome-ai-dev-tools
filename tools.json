@@ -455,6 +455,19 @@
     "pick_when": "You want an agent to control your signed-in Chrome tabs and desktop without stealing focus or spawning headless browsers."
   },
   {
+    "name": "Content Distributor by ZHITONG",
+    "url": "https://github.com/HUHANWEN09/zhitong-agent-plugins",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server and single-file CLI for publishing videos and posts across up to 14 social platforms via official APIs.",
+    "pick_when": "You want AI coding agents to draft, dryRun, and schedule multi-platform social publishing with human approval."
+  },
+  {
     "name": "Context7",
     "url": "https://github.com/upstash/context7",
     "category": "mcp",
@@ -2819,6 +2832,19 @@
     "health": "unchecked",
     "blurb": "Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS).",
     "pick_when": "You want an agent to check live Swiss or European payment outages from official status feeds without an API key."
+  },
+  {
+    "name": "ZHITONG Desktop Panel",
+    "url": "https://zhitong.xingyuzhitong.com/en/",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Cross-platform desktop workspace (macOS and Windows) for orchestrating parallel Claude Code, Codex, and Gemini threads.",
+    "pick_when": "You run multiple AI coding agent threads side by side across projects on macOS or Windows."
   },
   {
     "name": "Zipline MCP",
