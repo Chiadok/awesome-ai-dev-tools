@@ -1040,6 +1040,19 @@
     "pick_when": "You want to enforce rules on what an agent may do."
   },
   {
+    "name": "IPtorch Patent Search MCP",
+    "url": "https://iptorch.com/free-patent-search-connector",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server (no API key) for prior-art search and full text across 6.2M+ US/EP patent records.",
+    "pick_when": "You want an AI agent to search US (1976+) and EP (Dec 1978+) mechanical patents and read claims without local setup."
+  },
+  {
     "name": "Jan",
     "url": "https://github.com/janhq/jan",
     "category": "local-inference",
