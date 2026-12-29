@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "SocialScrape"
+url = "https://socialscrape.dev"
+category = "rag-and-data"
+blurb = "Social media data API and hosted MCP server: posts, comments, profiles, ad libraries and transcripts from 29 platforms."
+pick_when = "You want the same JSON fields from every social platform, so one parser covers them all."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
