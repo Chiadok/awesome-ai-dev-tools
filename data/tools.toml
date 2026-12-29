@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Zumpo Docs MCP"
+url = "https://docs.zumpo.io/mcp-server"
+category = "mcp"
+blurb = "Read-only MCP server for searching the Zumpo API reference and retrieving endpoint documentation."
+pick_when = "You want a coding agent to check social publishing request fields without connecting a workspace."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
