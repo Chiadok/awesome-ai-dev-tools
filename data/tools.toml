@@ -2399,6 +2399,28 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "SocialScrape"
+url = "https://socialscrape.dev"
+category = "rag-and-data"
+blurb = "Social media data API and hosted MCP server: posts, comments, profiles, ad libraries and transcripts from 29 platforms."
+pick_when = "You want the same JSON fields from every social platform, so one parser covers them all."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "AskSERP"
+url = "https://askserp.com"
+category = "mcp"
+blurb = "Hosted remote MCP server for your own Google Search Console, GA4 and Bing Webmaster data."
+pick_when = "You want your coding agent to check how your site does in search; 15 free lookups, then a one-time payment."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "BulkPublish"
 url = "https://www.bulkpublish.com"
 category = "mcp"

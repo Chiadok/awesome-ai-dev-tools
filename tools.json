@@ -221,6 +221,19 @@
     "pick_when": "You want local tracing and evaluation while developing."
   },
   {
+    "name": "AskSERP",
+    "url": "https://askserp.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server for your own Google Search Console, GA4 and Bing Webmaster data.",
+    "pick_when": "You want your coding agent to check how your site does in search; 15 free lookups, then a one-time payment."
+  },
+  {
     "name": "Astreus",
     "url": "https://github.com/astreus-ai/astreus",
     "category": "agent-frameworks",
@@ -2403,6 +2416,19 @@
     "health": "unchecked",
     "blurb": "Social media data API that returns public profiles, posts, comments and transcripts as JSON.",
     "pick_when": "You want live public social media data for an agent or app, with no scrapers to run."
+  },
+  {
+    "name": "SocialScrape",
+    "url": "https://socialscrape.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Social media data API and hosted MCP server: posts, comments, profiles, ad libraries and transcripts from 29 platforms.",
+    "pick_when": "You want the same JSON fields from every social platform, so one parser covers them all."
   },
   {
     "name": "SpideyData MCP Server",
