@@ -2275,6 +2275,19 @@
     "pick_when": "You want to design agent graphs visually and run them in code."
   },
   {
+    "name": "Rook",
+    "url": "https://github.com/LambdaTest/rook",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "CLI that generates tests from an AI agent's code, runs them against the live agent and scans its settings, MCP servers and skills.",
+    "pick_when": "You want an agent's actions graded from recorded tool calls instead of its own reply."
+  },
+  {
     "name": "SafeCLI",
     "url": "https://safecli.org/docs/agents",
     "category": "mcp",

@@ -1002,6 +1002,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Rook"
+url = "https://github.com/LambdaTest/rook"
+category = "evals-and-red-teaming"
+blurb = "CLI that generates tests from an AI agent's code, runs them against the live agent and scans its settings, MCP servers and skills."
+pick_when = "You want an agent's actions graded from recorded tool calls instead of its own reply."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "DeepEval"
 url = "https://github.com/confident-ai/deepeval"
 category = "evals-and-red-teaming"
