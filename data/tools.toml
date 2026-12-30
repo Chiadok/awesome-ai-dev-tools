@@ -2518,3 +2518,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "LangWatch"
+url = "https://github.com/langwatch/langwatch"
+category = "observability"
+blurb = "Open source platform for tracing, evaluating and testing LLM apps and agents."
+pick_when = "You want tracing and simulated agent tests in one platform you can self-host."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true

@@ -1287,6 +1287,19 @@
     "pick_when": "You use LangChain or LangGraph and accept a hosted service."
   },
   {
+    "name": "LangWatch",
+    "url": "https://github.com/langwatch/langwatch",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open source platform for tracing, evaluating and testing LLM apps and agents.",
+    "pick_when": "You want tracing and simulated agent tests in one platform you can self-host."
+  },
+  {
     "name": "Letta",
     "url": "https://github.com/letta-ai/letta",
     "category": "agent-frameworks",

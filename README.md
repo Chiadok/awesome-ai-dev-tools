@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**229 tools.** Links last checked on 2026-12-14.
+**230 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -248,6 +248,7 @@ Tracing, logging and monitoring for LLM applications.
 - [Helicone](https://github.com/Helicone/helicone) - Open source platform for logging and monitoring LLM requests. Pick it when you want request logging with a proxy and a dashboard. Apache-2.0, self-hostable, freemium.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open source platform for tracing, prompts and evaluation of LLM apps. Pick it when you want tracing and prompt management you can self-host. custom license, self-hostable, freemium.
 - [LangSmith](https://smith.langchain.com) - LangChain's hosted platform for tracing, evals and prompt management. Pick it when you use LangChain or LangGraph and accept a hosted service. closed source, freemium.
+- [LangWatch](https://github.com/langwatch/langwatch) - Open source platform for tracing, evaluating and testing LLM apps and agents. Pick it when you want tracing and simulated agent tests in one platform you can self-host. open source, self-hostable, freemium, maintainer.
 - [Logfire](https://github.com/pydantic/logfire) - Pydantic's observability platform with OpenTelemetry and LLM tracing. Pick it when you want one tool for app and LLM traces in Python. MIT, freemium.
 - [MLflow](https://github.com/mlflow/mlflow) - Platform for experiment tracking, model registry and LLM tracing. Pick it when you already use MLflow and want LLM tracing in it. Apache-2.0, self-hostable, free.
 - [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives. Pick it when you need to check an exported NeoMundi evidence archive independently of the originating service. open source, self-hostable, free, maintainer.
