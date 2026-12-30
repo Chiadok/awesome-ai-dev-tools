@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Apps66 Tools MCP"
+url = "https://apps66.com/mcp"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server for game audio header inspection (<= 64 KB), SRT/VTT subtitle QA, and media/file spec checks."
+pick_when = "You want read-only media header, subtitle QA, and file spec tools over remote MCP without API keys or local setup."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
