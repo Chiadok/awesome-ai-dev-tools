@@ -2408,3 +2408,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "AskSERP"
+url = "https://askserp.com"
+category = "mcp"
+blurb = "Hosted remote MCP server for your own Google Search Console, GA4 and Bing Webmaster data."
+pick_when = "You want your coding agent to check how your site does in search; 15 free lookups, then a one-time payment."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

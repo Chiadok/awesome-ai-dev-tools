@@ -221,6 +221,19 @@
     "pick_when": "You want local tracing and evaluation while developing."
   },
   {
+    "name": "AskSERP",
+    "url": "https://askserp.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server for your own Google Search Console, GA4 and Bing Webmaster data.",
+    "pick_when": "You want your coding agent to check how your site does in search; 15 free lookups, then a one-time payment."
+  },
+  {
     "name": "Astreus",
     "url": "https://github.com/astreus-ai/astreus",
     "category": "agent-frameworks",
