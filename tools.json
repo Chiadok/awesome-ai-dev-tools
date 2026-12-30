@@ -2184,6 +2184,19 @@
     "pick_when": "You want routing and fallbacks across providers."
   },
   {
+    "name": "PP-DocLayoutV4",
+    "url": "https://github.com/omnidocai/PP-DocLayoutV4",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Cross-platform document layout analysis port (ONNX Runtime, OpenVINO, PaddlePaddle, Rust) with 25 classes and reading order.",
+    "pick_when": "You want Apache-2.0 PDF layout detection and reading order on any CPU or GPU before chunking documents for RAG."
+  },
+  {
     "name": "Praxi-Bot",
     "url": "https://github.com/emreocell/Praxi-Bot",
     "category": "browser-agents",

@@ -2518,3 +2518,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "PP-DocLayoutV4"
+url = "https://github.com/omnidocai/PP-DocLayoutV4"
+category = "rag-and-data"
+blurb = "Cross-platform document layout analysis port (ONNX Runtime, OpenVINO, PaddlePaddle, Rust) with 25 classes and reading order."
+pick_when = "You want Apache-2.0 PDF layout detection and reading order on any CPU or GPU before chunking documents for RAG."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
