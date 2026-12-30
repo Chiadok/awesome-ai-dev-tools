@@ -1027,6 +1027,19 @@
     "pick_when": "You want request logging with a proxy and a dashboard."
   },
   {
+    "name": "HobStack",
+    "url": "https://github.com/HobStack/hobstack",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local app with a browser task board that runs Claude Code teams: a lead splits the work, specialists build it and reviewers check it.",
+    "pick_when": "You want a lead agent to split work across a Claude Code team and reviewers to check it."
+  },
+  {
     "name": "Improvado MCP",
     "url": "https://github.com/tekliner/improvado-mcp",
     "category": "mcp",
