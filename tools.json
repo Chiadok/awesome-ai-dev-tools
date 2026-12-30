@@ -2392,6 +2392,19 @@
     "pick_when": "You want live public social media data for an agent or app, with no scrapers to run."
   },
   {
+    "name": "SocialScrape",
+    "url": "https://socialscrape.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Social media data API and hosted MCP server: posts, comments, profiles, ad libraries and transcripts from 29 platforms.",
+    "pick_when": "You want the same JSON fields from every social platform, so one parser covers them all."
+  },
+  {
     "name": "SpideyData MCP Server",
     "url": "https://kieapi.com/mcp-server",
     "category": "mcp",
