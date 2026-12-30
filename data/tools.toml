@@ -2441,3 +2441,25 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Content Distributor by ZHITONG"
+url = "https://github.com/HUHANWEN09/zhitong-agent-plugins"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server and single-file CLI for publishing videos and posts to social platforms via their official APIs."
+pick_when = "You want AI coding agents to draft, dryRun, and schedule multi-platform social publishing with human approval."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "ZHITONG Desktop Panel"
+url = "https://zhitong.xingyuzhitong.com/en/"
+category = "coding-agents"
+blurb = "Cross-platform desktop workspace (macOS and Windows) for orchestrating parallel Claude Code, Codex, and Gemini threads."
+pick_when = "You run multiple AI coding agent threads side by side across projects on macOS or Windows."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
