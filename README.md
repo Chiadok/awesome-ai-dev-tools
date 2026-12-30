@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**225 tools.** Links last checked on 2026-12-14.
+**226 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -45,6 +45,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [Goose](https://github.com/aaif-goose/goose) - Local, extensible agent that runs tasks on your machine and connects to tools over MCP. Pick it when you want a local agent that can use many tools through MCP. Apache-2.0, self-hostable, free.
 - [HobStack](https://github.com/HobStack/hobstack) - Local app with a browser task board that runs Claude Code teams: a lead splits the work, specialists build it and reviewers check it. Pick it when you want a lead agent to split work across a Claude Code team and reviewers to check it. open source, free, maintainer.
 - [Kilo Code](https://github.com/Kilo-Org/kilocode) - Open source coding agent for VS Code with multiple modes and model providers. Pick it when you want a VS Code agent with an open source codebase. MIT, self-hostable, free.
+- [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed .spec/ framework and agent plugin that shares rules, decisions, and review gates across Claude Code, Codex, and Cursor. Pick it when you switch between coding agents and want project rules, context, and review gates stored in the repo. open source, self-hostable, free, maintainer.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for software engineering agents that work inside a sandbox. Pick it when you want an agent that takes on whole tasks and runs code safely. MIT, self-hostable, free.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop app that coordinates coding agents such as Claude Code, Codex and OpenCode alongside its own agents. Pick it when you want several agents working on one project from a single desktop app. open source, freemium.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) - Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review. Pick it when you run several coding agents at once on a Mac and want them to keep running when the app closes. open source, self-hostable, free, maintainer.

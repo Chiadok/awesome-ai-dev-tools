@@ -2474,3 +2474,14 @@ pricing = "free"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "LumioAgentSpec"
+url = "https://github.com/LumioGames/LumioAgentSpec"
+category = "coding-agents"
+blurb = "MIT-licensed .spec/ framework and agent plugin that shares rules, decisions, and review gates across Claude Code, Codex, and Cursor."
+pick_when = "You switch between coding agents and want project rules, context, and review gates stored in the repo."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true

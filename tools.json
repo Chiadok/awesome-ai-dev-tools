@@ -1469,6 +1469,19 @@
     "pick_when": "You want one tool for app and LLM traces in Python."
   },
   {
+    "name": "LumioAgentSpec",
+    "url": "https://github.com/LumioGames/LumioAgentSpec",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MIT-licensed .spec/ framework and agent plugin that shares rules, decisions, and review gates across Claude Code, Codex, and Cursor.",
+    "pick_when": "You switch between coding agents and want project rules, context, and review gates stored in the repo."
+  },
+  {
     "name": "Magic Hour MCP",
     "url": "https://github.com/magichourhq/magic-hour-mcp",
     "category": "mcp",
