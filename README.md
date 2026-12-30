@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**229 tools.** Links last checked on 2026-12-14.
+**230 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -224,6 +224,7 @@ Measure model and application quality, and test them for weaknesses.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent did, from recorded traces, no LLM judge. Pick it when you want to test agent behaviour from recorded traces in CI without paying for an LLM judge. open source, self-hostable, free, maintainer.
 - [autoevals](https://github.com/braintrustdata/autoevals) - Library of ready-made scorers for model outputs. Pick it when you want quick scorers for factuality, similarity and more. MIT, free.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Python framework for unit testing language model applications. Pick it when you want pytest-style tests for LLM outputs. Apache-2.0, self-hostable, free.
+- [Evalkeeper](https://github.com/seanhudson/evalkeeper) - TypeScript eval harness that compares models on an answer key a person confirms. Pick it when you want to choose a model for each AI feature in a TypeScript app by accuracy, must-pass misses, speed and cost. open source, self-hostable, free, maintainer.
 - [garak](https://github.com/NVIDIA/garak) - Scanner that probes language models for vulnerabilities. Pick it when you want to scan a model for weaknesses before release. Apache-2.0, self-hostable, free.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open source library for testing and scanning models and LLM agents. Pick it when you want automated scans for hallucination and bias. Apache-2.0, self-hostable, free.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework from the UK AI Security Institute for evaluating models and agents. Pick it when you want a well-structured eval framework with agent support. MIT, self-hostable, free.
