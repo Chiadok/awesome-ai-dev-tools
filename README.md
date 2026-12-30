@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**226 tools.** Links last checked on 2026-12-14.
+**227 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -144,6 +144,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [traxy MCP](https://github.com/traxy-ai/traxy-plugin) - Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound. Pick it when you want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP. closed source, freemium, maintainer.
 - [ZeroLog Payment Monitor MCP](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS). Pick it when you want an agent to check live Swiss or European payment outages from official status feeds without an API key. closed source, free, maintainer.
 - [Zipline MCP](https://zipline.fast/docs/mcp) - Hosted MCP server for GitHub Actions jobs on Zipline's runners: list runs, read job logs, rerun jobs and check costs. Pick it when you run GitHub Actions on Zipline and want your agent to read the log of a failed job and run it again. closed source, freemium, maintainer.
+- [Zumpo Docs MCP](https://docs.zumpo.io/mcp-server) - Read-only MCP server for searching the Zumpo API reference and retrieving endpoint documentation. Pick it when you want a coding agent to check social publishing request fields without connecting a workspace. closed source, free, maintainer.
 
 ## LLM Gateways and Clients
 
