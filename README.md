@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**229 tools.** Links last checked on 2026-12-14.
+**230 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -316,6 +316,7 @@ Let a model drive a browser or a computer.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - Automates browser workflows using vision models. Pick it when you want to automate sites that change often. AGPL-3.0, self-hostable, freemium.
 - [Stagehand](https://github.com/browserbase/stagehand) - Framework that mixes code and natural language for browser automation. Pick it when you want to drive a browser with a mix of code and prompts. MIT, self-hostable, free.
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Open source browser API built for AI agents. Pick it when you want a self-hosted browser service for agents. Apache-2.0, self-hostable, free.
+- [TestMu Embody](https://github.com/LambdaTest/embody) - Hosted MCP server that leases Macs, Linux VMs, iOS Simulators, Android emulators and real phones to agents by the minute. Pick it when you want an agent to use a mobile app or a Mac, not only a web page. closed source, freemium, maintainer.
 
 ## For Coding Agents
 

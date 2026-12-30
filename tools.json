@@ -2665,6 +2665,19 @@
     "pick_when": "You deploy on NVIDIA GPUs and need top speed."
   },
   {
+    "name": "TestMu Embody",
+    "url": "https://github.com/LambdaTest/embody",
+    "category": "browser-agents",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that leases Macs, Linux VMs, iOS Simulators, Android emulators and real phones to agents by the minute.",
+    "pick_when": "You want an agent to use a mobile app or a Mac, not only a web page."
+  },
+  {
     "name": "torchtune",
     "url": "https://github.com/meta-pytorch/torchtune",
     "category": "fine-tuning",
