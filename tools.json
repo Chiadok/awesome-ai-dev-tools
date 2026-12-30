@@ -221,6 +221,19 @@
     "pick_when": "You want local tracing and evaluation while developing."
   },
   {
+    "name": "AskSERP",
+    "url": "https://askserp.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server for your own Google Search Console, GA4 and Bing Webmaster data.",
+    "pick_when": "You want your coding agent to check how your site does in search; 15 free lookups, then a one-time payment."
+  },
+  {
     "name": "Astreus",
     "url": "https://github.com/astreus-ai/astreus",
     "category": "agent-frameworks",
@@ -338,6 +351,19 @@
     "pick_when": "You want managed browsers and accept a paid service."
   },
   {
+    "name": "BulkPublish",
+    "url": "https://www.bulkpublish.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that schedules and publishes social media posts to 15 networks and reads their analytics.",
+    "pick_when": "You want an AI assistant to draft, schedule and publish social posts and check how they performed."
+  },
+  {
     "name": "Can MCP",
     "url": "https://can.zeeland.studio/mcp",
     "category": "mcp",
@@ -453,6 +479,19 @@
     "health": "unchecked",
     "blurb": "Rust MCP daemon and MV3 Chrome bridge for background tab automation, OS accessibility, PTYs, and filesystem control.",
     "pick_when": "You want an agent to control your signed-in Chrome tabs and desktop without stealing focus or spawning headless browsers."
+  },
+  {
+    "name": "Content Distributor by ZHITONG",
+    "url": "https://github.com/HUHANWEN09/zhitong-agent-plugins",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server and single-file CLI for publishing videos and posts to social platforms via their official APIs.",
+    "pick_when": "You want AI coding agents to draft, dryRun, and schedule multi-platform social publishing with human approval."
   },
   {
     "name": "Context7",
@@ -988,6 +1027,19 @@
     "pick_when": "You want request logging with a proxy and a dashboard."
   },
   {
+    "name": "HobStack",
+    "url": "https://github.com/HobStack/hobstack",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local app with a browser task board that runs Claude Code teams: a lead splits the work, specialists build it and reviewers check it.",
+    "pick_when": "You want a lead agent to split work across a Claude Code team and reviewers to check it."
+  },
+  {
     "name": "Improvado MCP",
     "url": "https://github.com/tekliner/improvado-mcp",
     "category": "mcp",
@@ -1417,6 +1469,19 @@
     "pick_when": "You want one tool for app and LLM traces in Python."
   },
   {
+    "name": "LumioAgentSpec",
+    "url": "https://github.com/LumioGames/LumioAgentSpec",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MIT-licensed .spec/ framework and agent plugin that shares rules, decisions, and review gates across Claude Code, Codex, and Cursor.",
+    "pick_when": "You switch between coding agents and want project rules, context, and review gates stored in the repo."
+  },
+  {
     "name": "Magic Hour MCP",
     "url": "https://github.com/magichourhq/magic-hour-mcp",
     "category": "mcp",
@@ -1662,6 +1727,19 @@
     "health": "ok",
     "blurb": "Distributed vector database for large-scale similarity search.",
     "pick_when": "You expect billions of vectors and need a cluster."
+  },
+  {
+    "name": "MiniPerf",
+    "url": "https://github.com/MaxoPerf/miniperf",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "CLI and local MCP server that lets coding agents write, run and debug API, browser and load tests in YAML.",
+    "pick_when": "You want an agent to test the app it builds, with approval before each write and run."
   },
   {
     "name": "mistral.rs",
@@ -2392,6 +2470,19 @@
     "pick_when": "You want live public social media data for an agent or app, with no scrapers to run."
   },
   {
+    "name": "SocialScrape",
+    "url": "https://socialscrape.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Social media data API and hosted MCP server: posts, comments, profiles, ad libraries and transcripts from 29 platforms.",
+    "pick_when": "You want the same JSON fields from every social platform, so one parser covers them all."
+  },
+  {
     "name": "SpideyData MCP Server",
     "url": "https://kieapi.com/mcp-server",
     "category": "mcp",
@@ -2819,6 +2910,19 @@
     "health": "unchecked",
     "blurb": "Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS).",
     "pick_when": "You want an agent to check live Swiss or European payment outages from official status feeds without an API key."
+  },
+  {
+    "name": "ZHITONG Desktop Panel",
+    "url": "https://zhitong.xingyuzhitong.com/en/",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Cross-platform desktop workspace (macOS and Windows) for orchestrating parallel Claude Code, Codex, and Gemini threads.",
+    "pick_when": "You run multiple AI coding agent threads side by side across projects on macOS or Windows."
   },
   {
     "name": "Zipline MCP",
