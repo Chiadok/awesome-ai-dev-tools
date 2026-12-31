@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**232 tools.** Links last checked on 2026-12-14.
+**233 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -206,6 +206,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer that lets agents remember users across sessions. Pick it when you want agents to keep user preferences and facts. Apache-2.0, self-hostable, freemium.
 - [Milvus](https://github.com/milvus-io/milvus) - Distributed vector database for large-scale similarity search. Pick it when you expect billions of vectors and need a cluster. Apache-2.0, self-hostable, free.
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. Pick it when you already use Postgres and want vectors next to your data. custom license, self-hostable, free.
+- [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Cross-platform document layout analysis port (ONNX Runtime, OpenVINO, PaddlePaddle, Rust) with 25 classes and reading order. Pick it when you want Apache-2.0 PDF layout detection and reading order on any CPU or GPU before chunking documents for RAG. open source, self-hostable, free, maintainer.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with filtering, written in Rust. Pick it when you need fast vector search with metadata filters. Apache-2.0, self-hostable, free.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Open source retrieval engine with deep document understanding. Pick it when you want a ready retrieval system for complex documents. Apache-2.0, self-hostable, free.
 - [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values. Pick it when you need to check extracted values against the page, or want to self-host behind Reducto client code. open source, self-hostable, free, maintainer.
