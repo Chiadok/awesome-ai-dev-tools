@@ -2520,6 +2520,39 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "TestMu Embody"
+url = "https://github.com/LambdaTest/embody"
+category = "browser-agents"
+blurb = "Hosted MCP server that leases Macs, Linux VMs, iOS Simulators, Android emulators and real phones to agents by the minute."
+pick_when = "You want an agent to use a mobile app or a Mac, not only a web page."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "LangWatch"
+url = "https://github.com/langwatch/langwatch"
+category = "observability"
+blurb = "Open source platform for tracing, evaluating and testing LLM apps and agents."
+pick_when = "You want tracing and simulated agent tests in one platform you can self-host."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Evalkeeper"
+url = "https://github.com/seanhudson/evalkeeper"
+category = "evals-and-red-teaming"
+blurb = "TypeScript eval harness that compares models on an answer key a person confirms."
+pick_when = "You want to choose a model for each AI feature in a TypeScript app by accuracy, must-pass misses, speed and cost."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "PP-DocLayoutV4"
 url = "https://github.com/omnidocai/PP-DocLayoutV4"
 category = "rag-and-data"

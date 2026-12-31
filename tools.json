@@ -728,6 +728,19 @@
     "pick_when": "You want Claude or Cursor to ask what your team already decided and get the thread or PR behind it."
   },
   {
+    "name": "Evalkeeper",
+    "url": "https://github.com/seanhudson/evalkeeper",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript eval harness that compares models on an answer key a person confirms.",
+    "pick_when": "You want to choose a model for each AI feature in a TypeScript app by accuracy, must-pass misses, speed and cost."
+  },
+  {
     "name": "exo",
     "url": "https://github.com/exo-explore/exo",
     "category": "local-inference",
@@ -1285,6 +1298,19 @@
     "health": "ok",
     "blurb": "LangChain's hosted platform for tracing, evals and prompt management.",
     "pick_when": "You use LangChain or LangGraph and accept a hosted service."
+  },
+  {
+    "name": "LangWatch",
+    "url": "https://github.com/langwatch/langwatch",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open source platform for tracing, evaluating and testing LLM apps and agents.",
+    "pick_when": "You want tracing and simulated agent tests in one platform you can self-host."
   },
   {
     "name": "Letta",
@@ -2676,6 +2702,19 @@
     "health": "ok",
     "blurb": "NVIDIA's library for fast model inference on its GPUs.",
     "pick_when": "You deploy on NVIDIA GPUs and need top speed."
+  },
+  {
+    "name": "TestMu Embody",
+    "url": "https://github.com/LambdaTest/embody",
+    "category": "browser-agents",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that leases Macs, Linux VMs, iOS Simulators, Android emulators and real phones to agents by the minute.",
+    "pick_when": "You want an agent to use a mobile app or a Mac, not only a web page."
   },
   {
     "name": "torchtune",
