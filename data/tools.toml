@@ -2518,3 +2518,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "TestMu Embody"
+url = "https://github.com/LambdaTest/embody"
+category = "browser-agents"
+blurb = "Hosted MCP server that leases Macs, Linux VMs, iOS Simulators, Android emulators and real phones to agents by the minute."
+pick_when = "You want an agent to use a mobile app or a Mac, not only a web page."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
