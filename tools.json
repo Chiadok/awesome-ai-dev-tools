@@ -1937,6 +1937,19 @@
     "pick_when": "You want DeepSeek, GLM and Seed on one pay-per-use key, topped up by card, QRIS or Indonesian bank transfer."
   },
   {
+    "name": "NuboTrip",
+    "url": "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-auth Remote MCP server and travel dossier for bilateral visa rules, arrival cards, eSIM vs roaming math, and EU261 rights.",
+    "pick_when": "You want AI agents to query read-only visa, arrival portal, eSIM, and flight delay compensation rules over JSON-RPC 2.0 MCP."
+  },
+  {
     "name": "Nuttle",
     "url": "https://github.com/shiyue1250/nuttle",
     "category": "mcp",
