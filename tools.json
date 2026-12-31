@@ -728,6 +728,19 @@
     "pick_when": "You want Claude or Cursor to ask what your team already decided and get the thread or PR behind it."
   },
   {
+    "name": "Evalkeeper",
+    "url": "https://github.com/seanhudson/evalkeeper",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript eval harness that compares models on an answer key a person confirms.",
+    "pick_when": "You want to choose a model for each AI feature in a TypeScript app by accuracy, must-pass misses, speed and cost."
+  },
+  {
     "name": "exo",
     "url": "https://github.com/exo-explore/exo",
     "category": "local-inference",

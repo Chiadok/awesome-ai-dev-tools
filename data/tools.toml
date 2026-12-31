@@ -2540,3 +2540,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Evalkeeper"
+url = "https://github.com/seanhudson/evalkeeper"
+category = "evals-and-red-teaming"
+blurb = "TypeScript eval harness that compares models on an answer key a person confirms."
+pick_when = "You want to choose a model for each AI feature in a TypeScript app by accuracy, must-pass misses, speed and cost."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
