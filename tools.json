@@ -1924,6 +1924,19 @@
     "pick_when": "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
   },
   {
+    "name": "next-vibe",
+    "url": "https://github.com/techfreaque/next-vibe",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript framework where one endpoint definition becomes an MCP tool, an agent tool, a CLI command and a web page.",
+    "pick_when": "You want one codebase to serve a web app, its CLI and the tools its agents call."
+  },
+  {
     "name": "NodeHelix",
     "url": "https://nodehelix.io/",
     "category": "llm-gateways",

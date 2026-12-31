@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**233 tools.** Links last checked on 2026-12-14.
+**234 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -75,6 +75,7 @@ Libraries for building agents, calling models and getting structured output.
 - [Letta](https://github.com/letta-ai/letta) - Platform for agents with long-term, self-editing memory. Pick it when you want agents that keep and manage memory across sessions. Apache-2.0, self-hostable, free.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Framework for connecting models to your data with indexing and retrieval. Pick it when you are building retrieval over your own documents. MIT, self-hostable, free.
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for agents, workflows and retrieval. Pick it when you build AI features in TypeScript and want one framework. custom license, self-hostable, free.
+- [next-vibe](https://github.com/techfreaque/next-vibe) - TypeScript framework where one endpoint definition becomes an MCP tool, an agent tool, a CLI command and a web page. Pick it when you want one codebase to serve a web app, its CLI and the tools its agents call. open source, self-hostable, free, maintainer.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight Python SDK for agents with tools, handoffs and guardrails. Pick it when you build agents around OpenAI models and want a small SDK. MIT, free.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Library that constrains model output to a schema or grammar. Pick it when you need output that always matches a format. Apache-2.0, self-hostable, free.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Python agent framework built around typed inputs and outputs. Pick it when you want type-checked agents in a Pydantic-style codebase. MIT, self-hostable, free.
