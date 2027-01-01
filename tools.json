@@ -2392,6 +2392,19 @@
     "pick_when": "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
   },
   {
+    "name": "remio CLI",
+    "url": "https://www.remio.ai/user-guide/agent-booster-and-remote-access",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Command-line access to the remio desktop knowledge base for search, retrieval, and note actions.",
+    "pick_when": "You want a coding agent to retrieve notes or work context from the remio desktop app."
+  },
+  {
     "name": "ReMynd MCP",
     "url": "https://github.com/move37-com/remynd-mcp",
     "category": "mcp",
