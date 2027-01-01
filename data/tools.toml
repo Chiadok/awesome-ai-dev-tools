@@ -2584,3 +2584,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "NuboTrip"
+url = "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp"
+category = "mcp"
+blurb = "Zero-auth Remote MCP server and travel dossier for bilateral visa rules, arrival cards, eSIM vs roaming math, and EU261 rights."
+pick_when = "You want AI agents to query read-only visa, arrival portal, eSIM, and flight delay compensation rules over JSON-RPC 2.0 MCP."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
