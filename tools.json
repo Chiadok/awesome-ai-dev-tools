@@ -1924,6 +1924,19 @@
     "pick_when": "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
   },
   {
+    "name": "next-vibe",
+    "url": "https://github.com/techfreaque/next-vibe",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript framework where one endpoint definition becomes an MCP tool, an agent tool, a CLI command and a web page.",
+    "pick_when": "You want one codebase to serve a web app, its CLI and the tools its agents call."
+  },
+  {
     "name": "NodeHelix",
     "url": "https://nodehelix.io/",
     "category": "llm-gateways",
@@ -2390,6 +2403,19 @@
     "health": "unchecked",
     "blurb": "Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore.",
     "pick_when": "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
+  },
+  {
+    "name": "remio CLI",
+    "url": "https://www.remio.ai/user-guide/agent-booster-and-remote-access",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Command-line access to the remio desktop knowledge base for search, retrieval, and note actions.",
+    "pick_when": "You want a coding agent to retrieve notes or work context from the remio desktop app."
   },
   {
     "name": "ReMynd MCP",
