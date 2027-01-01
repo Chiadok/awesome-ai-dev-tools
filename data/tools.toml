@@ -2572,4 +2572,4 @@ pick_when = "You want a coding agent to retrieve notes or work context from the 
 pricing = "freemium"
 open_source = false
 self_hostable = false
-maintainer = false
+maintainer = true
