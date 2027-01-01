@@ -2562,3 +2562,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "next-vibe"
+url = "https://github.com/techfreaque/next-vibe"
+category = "agent-frameworks"
+blurb = "TypeScript framework where one endpoint definition becomes an MCP tool, an agent tool, a CLI command and a web page."
+pick_when = "You want one codebase to serve a web app, its CLI and the tools its agents call."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
